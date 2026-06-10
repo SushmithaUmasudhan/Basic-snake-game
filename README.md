@@ -36,5 +36,9 @@ This project is a classic Snake Game developed using Python and the Pygame libra
 * Sound effects and background music
 * Improved graphics
 
+# Output
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b6de48ef-cb2d-42cb-b613-0bd66b011704" />
+
+
 ## Author
 Sushmitha Umasudhan
